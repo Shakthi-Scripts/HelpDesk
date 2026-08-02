@@ -5,7 +5,8 @@ from app.embedding import model
 from app.config import (
     INDEX_FILE,
     METADATA_FILE,
-    TOP_K
+    TOP_K,
+    MIN_CONFIDENCE
 )
 
 print("Loading FAISS index...")
@@ -35,17 +36,20 @@ def retrieve(query: str, top_k: int = TOP_K):
         if idx == -1:
             continue
 
+        confidence = float(score)
+
+        # Ignore weak matches
+        if confidence < MIN_CONFIDENCE:
+            continue
+
         row = knowledge_base.iloc[idx]
 
         retrieved_documents.append({
 
             "question": row["question"],
-
             "answer": row["answer"],
-
             "category": row["category"],
-
-            "confidence": round(float(score), 4)
+            "confidence": round(confidence, 4)
 
         })
 

@@ -1,17 +1,27 @@
 # Python
 __pycache__/
 *.py[cod]
-*.pyo
+*$py.class
 
 # Virtual Environment
 venv/
+.env
 
 # VS Code
 .vscode/
 
-# OS Files
+# PyCharm
+.idea/
+
+# OS
 .DS_Store
 Thumbs.db
 
-# Python env
-.env
+# Logs
+*.log
+
+# Cache
+.pytest_cache/
+
+# Streamlit
+.streamlit/secrets.toml

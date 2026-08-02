@@ -20,4 +20,4 @@ GENERATOR_MODEL = "google/flan-t5-small"
 # Retrieval settings
 TOP_K = 3
 
-SIMILARITY_THRESHOLD = 0.65
+MIN_CONFIDENCE = 0.70
