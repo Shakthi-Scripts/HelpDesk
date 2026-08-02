@@ -1,41 +1,47 @@
 from transformers import AutoTokenizer, AutoModelForSeq2SeqLM
-from rag import retrieve
+from app.config import GENERATOR_MODEL
+from app.retriever import retrieve
 
-print("Loading FLAN-T5...")
+print("Loading generator model...")
 
-model_name = "google/flan-t5-base"
+tokenizer = AutoTokenizer.from_pretrained(GENERATOR_MODEL)
+model = AutoModelForSeq2SeqLM.from_pretrained(GENERATOR_MODEL)
 
-tokenizer = AutoTokenizer.from_pretrained(model_name)
-model = AutoModelForSeq2SeqLM.from_pretrained(model_name)
+print("Generator loaded.")
 
-def generate_answer(user_question):
 
-    results = retrieve(user_question, top_k=3)
+def generate_answer(question: str):
+
+    docs = retrieve(question)
+
+    if not docs:
+        return {
+            "question": question,
+            "category": "Unknown",
+            "confidence": 0,
+            "generated_answer": "Sorry, I couldn't find a relevant answer.",
+            "retrieved_documents": []
+        }
 
     context = ""
 
-    for i, r in enumerate(results, start=1):
+    for doc in docs:
         context += (
-            f"Document {i}\n"
-            f"Question: {r['question']}\n"
-            f"Answer: {r['answer']}\n\n"
+            f"Question: {doc['question']}\n"
+            f"Answer: {doc['answer']}\n\n"
         )
 
     prompt = f"""
 You are an AI Helpdesk Assistant.
 
-Instructions:
-- Answer ONLY using the information in the retrieved documents.
-- Do not invent new information.
-- If the answer is not available, reply:
-  "I couldn't find the answer in the knowledge base."
+Answer ONLY using the information below.
 
-Retrieved Documents:
+Context:
 
 {context}
 
 User Question:
-{user_question}
+{question}
 
 Answer:
 """
@@ -53,4 +59,15 @@ Answer:
         do_sample=False
     )
 
-    return tokenizer.decode(outputs[0], skip_special_tokens=True)
+    answer = tokenizer.decode(
+        outputs[0],
+        skip_special_tokens=True
+    )
+
+    return {
+        "question": question,
+        "category": docs[0]["category"],
+        "confidence": docs[0]["confidence"],
+        "generated_answer": answer,
+        "retrieved_documents": docs
+    }

@@ -1,11 +1,11 @@
 from fastapi import FastAPI
 from pydantic import BaseModel
+
 from app.generator import generate_answer
 
 app = FastAPI(
     title="Helpdesk RAG Chatbot",
-    description="AI-powered Helpdesk using FAISS + Sentence Transformers + FLAN-T5",
-    version="1.0"
+    version="1.0.0"
 )
 
 
@@ -14,16 +14,12 @@ class QuestionRequest(BaseModel):
 
 
 @app.get("/")
-def root():
+def home():
     return {
-        "status": "running",
-        "message": "Helpdesk RAG API is running successfully"
+        "message": "Helpdesk RAG API is running."
     }
 
 
 @app.post("/ask")
 def ask(request: QuestionRequest):
-
-    response = generate_answer(request.question)
-
-    return response
+    return generate_answer(request.question)
