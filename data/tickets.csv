@@ -1,0 +1,501 @@
+﻿question,answer,category
+How do I reset my password?,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+I forgot my password,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Password is incorrect,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+I can't log in,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Unable to sign in,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Forgot my VPN password,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Forgot my HR portal password,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Forgot my email password,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Reset my account password,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Login failed due to incorrect password,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Account locked,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Unlock my account,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Password expired,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+How do I unlock my account?,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Cannot access ERP login,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Cannot access intranet,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+SSO login failed,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+MFA code not working,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+OTP not received,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Authentication failed,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+How do I check my leave balance?,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Show my leave balance,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Remaining leave days,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+How many leave days do I have left?,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+View available leave,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Check leave balance,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+See my remaining leave,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Leave balance,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Available leave balance,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Leave quota,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+How do I apply for leave?,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Apply leave,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Submit leave request,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Request annual leave,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Request sick leave,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Create leave request,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Leave application,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Apply casual leave,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Need to apply leave,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Leave request process,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Check leave status,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Is my leave approved?,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Leave request status,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Track leave request,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Leave approval status,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Has my leave been approved?,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+View leave request,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Pending leave request,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Leave workflow status,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+My leave status,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Download payslip,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Where is my payslip?,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Salary slip,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Download salary slip,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+View payslip,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Previous payslip,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Current payslip,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Payroll slip,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Monthly payslip,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Need salary slip,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+VPN not working,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Cannot connect to VPN,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+VPN connection failed,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+VPN login issue,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+VPN disconnected,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+VPN error,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+VPN timeout,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Remote access issue,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Cannot access office network,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+VPN keeps disconnecting,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Update profile,Go to HR Portal > Profile to update your personal information.,HR
+Change phone number,Go to HR Portal > Profile to update your personal information.,HR
+Update address,Go to HR Portal > Profile to update your personal information.,HR
+Edit employee profile,Go to HR Portal > Profile to update your personal information.,HR
+Change emergency contact,Go to HR Portal > Profile to update your personal information.,HR
+Update personal details,Go to HR Portal > Profile to update your personal information.,HR
+Modify profile,Go to HR Portal > Profile to update your personal information.,HR
+Change contact information,Go to HR Portal > Profile to update your personal information.,HR
+Update employee information,Go to HR Portal > Profile to update your personal information.,HR
+Edit HR profile,Go to HR Portal > Profile to update your personal information.,HR
+Pending leave request for me,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Unable to sign in,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Change phone number urgently,Go to HR Portal > Profile to update your personal information.,HR
+Leave approval status?,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Unable to sign in,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+How do I reset my password?,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+View payslip?,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Apply casual leave now,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Submit leave request please,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Previous payslip,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Current payslip please,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Submit leave request,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Cannot connect to VPN please,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Leave balance?,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+I can't log in?,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Where is my payslip? urgently,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+OTP not received,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Update address for me,Go to HR Portal > Profile to update your personal information.,HR
+How do I check my leave balance? please,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Download salary slip for me,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Cannot connect to VPN?,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+I forgot my password now,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Pending leave request please,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+OTP not received?,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Previous payslip?,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+VPN login issue urgently,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Monthly payslip please,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Change contact information now,Go to HR Portal > Profile to update your personal information.,HR
+VPN login issue?,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Download salary slip,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Has my leave been approved??,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+VPN login issue urgently,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Unable to sign in for me,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Check leave balance urgently,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Authentication failed for me,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Check leave status,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Cannot access intranet please,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Monthly payslip?,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Where is my payslip? please,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+OTP not received for me,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+VPN login issue now,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Update profile,Go to HR Portal > Profile to update your personal information.,HR
+Has my leave been approved? for me,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+How do I check my leave balance? now,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Salary slip urgently,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Login failed due to incorrect password urgently,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Show my leave balance,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Submit leave request now,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Update employee information for me,Go to HR Portal > Profile to update your personal information.,HR
+Leave workflow status for me,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Is my leave approved? now,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+View leave request,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Remaining leave days for me,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+See my remaining leave,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Forgot my email password now,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+View payslip for me,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Download salary slip urgently,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Leave balance for me,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+VPN error for me,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Available leave balance urgently,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Cannot connect to VPN,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+VPN login issue please,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+VPN disconnected please,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Forgot my HR portal password now,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Leave request status now,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Authentication failed now,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Authentication failed please,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Authentication failed please,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Forgot my email password,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Update address,Go to HR Portal > Profile to update your personal information.,HR
+VPN connection failed for me,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Remote access issue please,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Need salary slip urgently,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+VPN connection failed please,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+How do I check my leave balance? urgently,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Edit HR profile now,Go to HR Portal > Profile to update your personal information.,HR
+Pending leave request for me,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Leave request status?,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Monthly payslip please,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+SSO login failed?,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Pending leave request for me,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Update personal details for me,Go to HR Portal > Profile to update your personal information.,HR
+SSO login failed please,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+OTP not received please,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Download salary slip for me,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Update personal details now,Go to HR Portal > Profile to update your personal information.,HR
+Request sick leave?,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Login failed due to incorrect password?,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Request sick leave for me,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+MFA code not working?,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Track leave request now,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Create leave request now,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Cannot connect to VPN,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Leave quota for me,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+See my remaining leave for me,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Show my leave balance?,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+I can't log in urgently,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Forgot my VPN password?,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Is my leave approved?,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+How do I apply for leave? for me,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Check leave status,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+VPN not working now,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Cannot access office network,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Payroll slip urgently,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+View available leave please,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Has my leave been approved? for me,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Forgot my email password please,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Is my leave approved? please,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Request annual leave urgently,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Account locked please,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Need salary slip?,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Unlock my account for me,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Update employee information for me,Go to HR Portal > Profile to update your personal information.,HR
+Reset my account password urgently,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Forgot my HR portal password please,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Reset my account password now,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+How many leave days do I have left? now,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Payroll slip for me,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Edit HR profile urgently,Go to HR Portal > Profile to update your personal information.,HR
+Unable to sign in,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Authentication failed for me,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Authentication failed for me,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Pending leave request urgently,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+VPN keeps disconnecting,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Update address,Go to HR Portal > Profile to update your personal information.,HR
+Remote access issue for me,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Leave quota urgently,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Password is incorrect for me,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Leave balance for me,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+VPN connection failed please,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Salary slip now,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+VPN error for me,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Update profile now,Go to HR Portal > Profile to update your personal information.,HR
+Leave approval status for me,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Authentication failed?,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Cannot connect to VPN?,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Apply leave now,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+View payslip urgently,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+View payslip please,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Leave quota now,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Need to apply leave,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+VPN disconnected?,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Submit leave request please,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+VPN keeps disconnecting urgently,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Modify profile?,Go to HR Portal > Profile to update your personal information.,HR
+Where is my payslip? urgently,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Monthly payslip?,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Unable to sign in for me,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+MFA code not working?,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Unlock my account please,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+VPN keeps disconnecting urgently,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+VPN not working?,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+How do I check my leave balance? urgently,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Change contact information?,Go to HR Portal > Profile to update your personal information.,HR
+Has my leave been approved? urgently,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+VPN connection failed for me,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Unable to sign in for me,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+I can't log in?,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+My leave status urgently,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Remaining leave days urgently,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Remaining leave days now,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+MFA code not working?,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+I forgot my password for me,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+View available leave now,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Payroll slip please,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Leave request process please,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Leave workflow status,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Show my leave balance for me,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+How do I reset my password?,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+VPN login issue urgently,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Check leave status urgently,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Download payslip?,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Unable to sign in please,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+How do I apply for leave? urgently,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Payroll slip urgently,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Edit employee profile urgently,Go to HR Portal > Profile to update your personal information.,HR
+How do I check my leave balance??,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+See my remaining leave,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+How do I apply for leave? now,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Update address,Go to HR Portal > Profile to update your personal information.,HR
+Check leave status,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Authentication failed,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Create leave request,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Leave workflow status?,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Update employee information urgently,Go to HR Portal > Profile to update your personal information.,HR
+Has my leave been approved? please,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+VPN timeout for me,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Need salary slip urgently,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Cannot connect to VPN now,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Cannot access office network,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Change emergency contact urgently,Go to HR Portal > Profile to update your personal information.,HR
+Forgot my HR portal password please,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Payroll slip?,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Need salary slip,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Change phone number,Go to HR Portal > Profile to update your personal information.,HR
+Leave workflow status now,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Show my leave balance now,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Previous payslip urgently,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Password is incorrect,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Change contact information for me,Go to HR Portal > Profile to update your personal information.,HR
+Check leave balance now,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Modify profile,Go to HR Portal > Profile to update your personal information.,HR
+Update address for me,Go to HR Portal > Profile to update your personal information.,HR
+My leave status for me,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+How do I check my leave balance? for me,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Update address,Go to HR Portal > Profile to update your personal information.,HR
+Previous payslip now,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+VPN error,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+View leave request now,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Submit leave request now,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Leave approval status?,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+VPN login issue urgently,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+How do I apply for leave? for me,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Update address,Go to HR Portal > Profile to update your personal information.,HR
+Current payslip for me,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Edit employee profile please,Go to HR Portal > Profile to update your personal information.,HR
+VPN timeout for me,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+How do I reset my password?,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+How do I check my leave balance? now,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Leave application for me,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Change emergency contact urgently,Go to HR Portal > Profile to update your personal information.,HR
+Submit leave request for me,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Salary slip?,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+View payslip now,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+VPN keeps disconnecting,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Show my leave balance,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+OTP not received urgently,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Available leave balance for me,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Password expired for me,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Remote access issue please,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Pending leave request now,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Check leave balance?,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Remote access issue now,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+See my remaining leave please,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Reset my account password?,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Previous payslip for me,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+VPN disconnected please,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Apply casual leave,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Salary slip?,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Update employee information urgently,Go to HR Portal > Profile to update your personal information.,HR
+Current payslip?,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Forgot my HR portal password,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Create leave request,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Change emergency contact,Go to HR Portal > Profile to update your personal information.,HR
+Download payslip please,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Check leave status,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Account locked,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Leave application now,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Forgot my HR portal password now,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Remaining leave days urgently,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Download salary slip,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Apply casual leave now,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Leave quota now,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Pending leave request please,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+VPN error?,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+View payslip urgently,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Download salary slip,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Leave application,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+VPN error please,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Leave workflow status?,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Has my leave been approved?,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+I forgot my password urgently,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Remaining leave days,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Forgot my email password?,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Salary slip now,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Cannot access intranet please,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Need to apply leave now,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Remaining leave days urgently,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Unlock my account for me,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Cannot access intranet urgently,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Request sick leave?,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Password is incorrect please,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Leave approval status for me,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Cannot access intranet,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Change phone number?,Go to HR Portal > Profile to update your personal information.,HR
+Current payslip for me,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Submit leave request?,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+How do I unlock my account? for me,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Current payslip,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Forgot my VPN password for me,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+VPN timeout?,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Download salary slip urgently,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Is my leave approved? now,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Check leave status,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Forgot my email password,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Need salary slip,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Remaining leave days?,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Check leave status please,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Available leave balance now,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Unlock my account now,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+OTP not received urgently,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Login failed due to incorrect password now,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Need to apply leave please,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Is my leave approved?,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+View payslip?,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+VPN timeout now,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Track leave request urgently,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+I can't log in please,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Leave workflow status urgently,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+OTP not received?,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+How many leave days do I have left?,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Need to apply leave for me,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Edit employee profile please,Go to HR Portal > Profile to update your personal information.,HR
+Previous payslip?,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Apply leave for me,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Remote access issue for me,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Create leave request please,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+VPN timeout now,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Edit HR profile,Go to HR Portal > Profile to update your personal information.,HR
+How do I check my leave balance? now,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Forgot my HR portal password for me,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Account locked,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Leave quota?,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Monthly payslip please,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Previous payslip please,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+View payslip please,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Forgot my email password for me,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+View leave request now,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Account locked now,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+VPN timeout please,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Need to apply leave please,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Password is incorrect?,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Cannot access intranet now,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Password is incorrect please,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Unable to sign in please,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Need salary slip?,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Show my leave balance please,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Update address,Go to HR Portal > Profile to update your personal information.,HR
+My leave status urgently,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Modify profile for me,Go to HR Portal > Profile to update your personal information.,HR
+Leave balance urgently,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Authentication failed urgently,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Update address please,Go to HR Portal > Profile to update your personal information.,HR
+Change emergency contact please,Go to HR Portal > Profile to update your personal information.,HR
+Cannot access ERP login urgently,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+How do I unlock my account? now,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Change emergency contact for me,Go to HR Portal > Profile to update your personal information.,HR
+Check leave balance?,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+View available leave,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Cannot access office network,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Check leave status now,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Leave quota now,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Change phone number now,Go to HR Portal > Profile to update your personal information.,HR
+Edit HR profile urgently,Go to HR Portal > Profile to update your personal information.,HR
+Salary slip for me,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+View leave request please,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Remote access issue now,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+View leave request,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Change phone number please,Go to HR Portal > Profile to update your personal information.,HR
+How do I apply for leave? for me,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Payroll slip urgently,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Cannot access office network now,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Authentication failed please,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Update personal details,Go to HR Portal > Profile to update your personal information.,HR
+Available leave balance please,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+How many leave days do I have left??,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Remote access issue urgently,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+How many leave days do I have left??,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+MFA code not working urgently,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+VPN connection failed,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Password is incorrect now,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+VPN error,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Login failed due to incorrect password now,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Cannot connect to VPN now,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Where is my payslip? urgently,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+I forgot my password please,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+View payslip urgently,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Reset my account password,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+How do I check my leave balance? for me,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+How do I apply for leave??,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Leave workflow status for me,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+I forgot my password,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+How do I unlock my account? please,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+OTP not received for me,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Leave request process?,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Create leave request now,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Password expired for me,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+VPN disconnected now,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Apply casual leave urgently,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Check leave balance now,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+VPN timeout,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Authentication failed now,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+VPN not working for me,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Create leave request,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Create leave request for me,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Check leave status?,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Request annual leave please,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Request annual leave for me,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+VPN connection failed?,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+View payslip for me,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+VPN not working urgently,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+My leave status urgently,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Password expired please,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Cannot access intranet?,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+VPN keeps disconnecting?,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Authentication failed,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Change phone number,Go to HR Portal > Profile to update your personal information.,HR
+VPN login issue?,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Check leave status for me,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+View leave request for me,Go to HR Portal > Leave > Leave Status to check the approval status of your leave request.,Leave
+Leave application for me,"Go to HR Portal > Leave > Apply Leave, select the leave type, choose the dates, and submit your request.",Leave
+Remaining leave days now,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+Remaining leave days?,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+VPN not working urgently,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+See my remaining leave please,Go to HR Portal > Leave > Leave Balance to view your available leave.,Leave
+VPN login issue please,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+MFA code not working?,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Current payslip?,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+Forgot my VPN password please,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+VPN timeout for me,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+Forgot my email password now,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Unable to sign in for me,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Change contact information please,Go to HR Portal > Profile to update your personal information.,HR
+View payslip urgently,Go to Payroll > Payslips to download your current or previous salary slips.,Payroll
+How do I reset my password?,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Authentication failed urgently,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+MFA code not working urgently,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+Cannot connect to VPN please,"Restart the VPN client and reconnect. If the problem continues, contact the IT Service Desk.",IT
+How do I reset my password? please,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
+MFA code not working for me,"Click 'Forgot Password' on the login page to reset your password. If the issue persists, contact the IT Service Desk.",Authentication
